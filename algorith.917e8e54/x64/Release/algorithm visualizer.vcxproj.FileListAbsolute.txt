@@ -1,0 +1,10 @@
+D:\SANGAM\algorithm visualizer\x64\Release\sfml-graphics-3.dll
+D:\SANGAM\algorithm visualizer\x64\Release\sfml-window-3.dll
+D:\SANGAM\algorithm visualizer\x64\Release\sfml-system-3.dll
+D:\SANGAM\algorithm visualizer\x64\Release\freetype.dll
+D:\SANGAM\algorithm visualizer\x64\Release\zlib1.dll
+D:\SANGAM\algorithm visualizer\x64\Release\bz2.dll
+D:\SANGAM\algorithm visualizer\x64\Release\libpng16.dll
+D:\SANGAM\algorithm visualizer\x64\Release\brotlidec.dll
+D:\SANGAM\algorithm visualizer\x64\Release\brotlicommon.dll
+D:\SANGAM\algorithm visualizer\algorith.917e8e54\x64\Release\algorith.C60315D8.Up2Date
