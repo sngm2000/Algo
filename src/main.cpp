@@ -12,10 +12,14 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // buildAlgoNameList — ImGui::Combo needs a const char* array
 // ─────────────────────────────────────────────────────────────────────────────
-std::vector<const char*> buildNameList(const Visualizer& viz) {
+std::vector<const char*> buildNameList(const Visualizer& viz)
+{
     std::vector<const char*> names;
     for (auto& a : viz.algorithms)
+    {
         names.push_back(a->name().c_str());
+    }
+        
     return names;
 }
 
@@ -201,8 +205,10 @@ int main() {
     sf::Clock clock;
 
     // ── Main loop ────────────────────────────────────────────────────────────
-    while (window.isOpen()) {
-        while (const std::optional<sf::Event> event = window.pollEvent()) {
+    while (window.isOpen()) 
+    {
+        while (const std::optional<sf::Event> event = window.pollEvent()) 
+        {
             ImGui::SFML::ProcessEvent(window, *event);
             if (event->is<sf::Event::Closed>()) window.close();
 

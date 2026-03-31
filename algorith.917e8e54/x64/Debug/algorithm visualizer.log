@@ -1,5 +1,0 @@
-﻿  main.cpp
-D:\SANGAM\algorithm visualizer\src\main.cpp(182,22): warning C4834: discarding return value of function with [[nodiscard]] attribute
-  algorithm visualizer.vcxproj -> D:\SANGAM\algorithm visualizer\x64\Debug\algorithm visualizer.exe
-  'pwsh.exe' is not recognized as an internal or external command,
-  operable program or batch file.

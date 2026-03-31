@@ -1,9 +1,0 @@
-﻿  main.cpp
-D:\SANGAM\algorithm visualizer\src\main.cpp(182,22): warning C4834: discarding return value of function with [[nodiscard]] attribute
-  Generating code
-  Previous IPDB not found, fall back to full compilation.
-  All 847 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
-  Finished generating code
-  algorithm visualizer.vcxproj -> D:\SANGAM\algorithm visualizer\x64\Release\algorithm visualizer.exe
-  'pwsh.exe' is not recognized as an internal or external command,
-  operable program or batch file.

@@ -3,7 +3,10 @@
 
 class BubbleSort : public Algorithm {
 public:
-    std::string name() const override { return "Bubble Sort"; }
+    std::string name() const override 
+    { 
+        return "Bubble Sort";
+    }
 
     std::string description() const override {
         return "Repeatedly steps through the list, compares adjacent elements\n"

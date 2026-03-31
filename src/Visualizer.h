@@ -19,7 +19,7 @@ public:
     // ── Playback state ────────────────────────────────────────────────────────
     bool  playing   = false;
     float speed     = 10.0f;   // steps per second
-    int   arraySize = 40;
+    int   arraySize = 20;
 
     // ── Algorithm list ────────────────────────────────────────────────────────
     std::vector<std::unique_ptr<Algorithm>> algorithms;
